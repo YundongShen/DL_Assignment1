@@ -1,2 +1,16 @@
-# Project dependencies
-# Add your dependencies here
+# Core dependencies for NLP and deep learning
+nltk
+# spacy needs compilation - install separately if needed
+
+# PyTorch (CPU version - change to cu118/cu121 if GPU support needed)
+torch==2.0.0
+torchvision
+torchaudio
+
+# HuggingFace ecosystem
+transformers
+datasets
+
+# Visualization and analysis (optional)
+matplotlib
+scikit-learn

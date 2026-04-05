@@ -18,6 +18,32 @@ build/
 .idea/
 *.swp
 *.swo
+
+# Model files & checkpoints (large files)
+model_output*/
+*.pt
+*.bin
+model_weights_complete.pt
+
+# Training & logs
+training.log*
+*.log
+.venv_old/
+
+# Data files (if too large)
+*.pkl
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Old/backup files
+a1_1.zip
+*.zip
 *~
 
 # OS
